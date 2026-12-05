@@ -5,7 +5,7 @@ document.getElementById('openInvitation').addEventListener('click', () => {
   cover.addEventListener('animationend', () => cover.remove(), {once:true});
 });
 
-const targetDate = new Date('2026-12-20T13:00:00+05:00').getTime();
+const targetDate = new Date('2026-12-22T13:00:00+05:00').getTime();
 function updateCountdown() {
   const distance = targetDate - Date.now();
   if (distance <= 0) {
