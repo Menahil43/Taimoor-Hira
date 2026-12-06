@@ -20,7 +20,7 @@ A responsive, single-page Nikkah invitation website using the supplied artwork.
 ## Event details
 - Taimoor Raza, son of Mr. & Mrs. Malik Faiz Rasool
 - Hira Asif, daughter of Mr. & Mrs. Asif Shahab
-- 22 December 2026 / 16 Rajab 1448 AH
+- 22 December 2026 / 13 Rajab 1448 AH
 - Saleem Palace
 - Nikkah time: 1:00 PM to 5:00 PM
 - RSVP line: All Brothers and Cousins
